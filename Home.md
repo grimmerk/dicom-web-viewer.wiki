@@ -1,4 +1,4 @@
 Welcome to the dicom-viewer-extension wiki!
 
 Issues:
-- It only shows the 1st frame for multi-frame type of files. https://fnndsc.github.io/ami/#viewers_upload is a referenced tool to switch frames. 
+- This extension only shows the 1st frame for multi-frame type of files currently. https://fnndsc.github.io/ami/#viewers_upload is another referenced tool which is able to switch frames and it is based on [cornerstone.js](https://github.com/cornerstonejs/cornerstone). However, it can not render DICOM files with missing TransferSyntaxUID.   

@@ -6,3 +6,6 @@ Issues:
 Other useful utility:
 - http://ric.uthscsa.edu/mango/mango.html (Desktop app, Win/macOS/Linux, close source)
 - http://rii.uthscsa.edu/mango/papaya/ (Web, already converting pixel value to Hounsfield scale/unit as y value)
+
+Samples:
+- http://www.barre.nom.fr/medical/samples/. 

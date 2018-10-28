@@ -1,11 +1,12 @@
 Welcome to the DICOM web viewer wiki!
 
 Issues:
-- ~Figure out how to debugging production build with Source Map and breakpoint. It ever succeeded but somehow it does not work for now.~ (it works on github pages now)
-- Loading build folder to test locally fails. The generated `build/index.html` wants to use `/dicom-web-http://127.0.0.1:8080/dicom-web-viewer/static/` but no this path in local filesystem. 404 not found. 
+1. ~Figure out how to debugging production build with Source Map and breakpoint. It ever succeeded but somehow it does not work for now.~ (it works on GitHub pages now)
+2. Using `http-server` to load build folder for testing locally fails. Some requested files are `404 not found`. Whatever `homepage` is set or not.
+3. To load extension locally, `homepage` should be commented. Otherwise, the generated `build/index.html` will want to use `/dicom-web-http://127.0.0.1:8080/dicom-web-viewer/static/` but no this path in local filesystem. So the build submitting to chrome store may need to ignore this `homepage` too.
 
 Other useful utility:
-- http://ric.uthscsa.edu/mango/mango.html (Desktop app, Win/macOS/Linux, close source)
+- http://ric.uthscsa.edu/mango/mango.html (Desktop app, Win/macOS/Linux, closed source)
 - http://rii.uthscsa.edu/mango/papaya/ (Web, already converting pixel value to Hounsfield scale/unit as y value)
 - https://fnndsc.github.io/ami/#viewers_upload is another referenced tool which is able to switch frames and it is based on [cornerstone.js](https://github.com/cornerstonejs/cornerstone). However, it can not render DICOM files with missing TransferSyntaxUID.   
 

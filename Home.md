@@ -6,9 +6,10 @@ Issues:
 3. [Note] To load extension locally, `homepage` should be commented. Otherwise, the generated `build/index.html` will want to use `/dicom-web-http://127.0.0.1:8080/dicom-web-viewer/static/` but no this path in local filesystem. The debugger works in chrome extension locally now. So the build submitting to chrome store may need to ignore this `homepage` too.
 
 Other useful utility:
-- http://ric.uthscsa.edu/mango/mango.html (Desktop app, Win/macOS/Linux, closed source)
-- http://rii.uthscsa.edu/mango/papaya/ (Web, already converting pixel value to Hounsfield scale/unit as y value)
-- https://fnndsc.github.io/ami/#viewers_upload is another referenced tool which is able to switch frames and it is based on [cornerstone.js](https://github.com/cornerstonejs/cornerstone). However, it can not render DICOM files with missing TransferSyntaxUID.   
+- http://ric.uthscsa.edu/mango/mango.html Desktop app, Win/macOS/Linux, closed source
+- http://rii.uthscsa.edu/mango/papaya/ Web, already converting pixel value to Hounsfield scale/unit as y value
+- https://fnndsc.github.io/ami/#viewers_upload is another referenced Web tool which is able to switch frames and it is based on [cornerstone.js](https://github.com/cornerstonejs/cornerstone). However, it can not render DICOM files with missing TransferSyntaxUID.
+- https://www.slicer.org/ Win/macOS/Linux Desktop 3D Slicer app which can view DICOM, open source, [src](https://github.com/Slicer/Slicer)  
 
 Samples:
 - http://www.barre.nom.fr/medical/samples/. 

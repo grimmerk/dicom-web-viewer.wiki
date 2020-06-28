@@ -13,7 +13,7 @@ Other useful utility:
 - https://fnndsc.github.io/ami/#viewers_upload is another referenced Web tool which is able to switch frames and it is based on [cornerstone.js](https://github.com/cornerstonejs/cornerstone). However, it can not render DICOM files with missing TransferSyntaxUID.
 - https://www.slicer.org/ Win/macOS/Linux Desktop 3D Slicer app which can view DICOM, open source, [src](https://github.com/Slicer/Slicer). It can view a different orientation, axial, sagittal, coronal.    
 - (201910 update): https://apps.apple.com/us/app/miele-lxiv/id988332475?mt=12 miele-lxiv, Mac Desktop DICOM viewer app. Open source.  
-- (2020 update): http://www.itksnap.org/pmwiki/pmwiki.php, ITK-SNAP, Win/Mac/linux desktop. open source 
+- (2020 update): http://www.itksnap.org/pmwiki/pmwiki.php, ITK-SNAP, 3D, Win/Mac/linux desktop. open source 
 
 Samples:
 - http://www.barre.nom.fr/medical/samples/. 

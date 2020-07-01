@@ -51,3 +51,5 @@ v1.0:
 3. YBR Photometric DICOM
 
 ## CLI tool
+In terminal, open DICOM files with this chrome extension
+https://www.npmjs.com/package/cli-open-dicom-with-chrome

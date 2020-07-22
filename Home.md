@@ -67,8 +67,8 @@ Use https://www.npmjs.com/package/cli-open-dicom-with-chrome, to open DICOM file
 ### Installation
 
 1. You need to install Node.js first, https://nodejs.org/en/
-2. Then, in your terminal, execute `npm install -g npm install -g cli-open-dicom-with-chrome`
-3. If it fails to install due to permission issue, try to add `sudo`, `sudo npm install -g npm install -g cli-open-dicom-with-chrome`
+2. Then, in your terminal, execute `npm install -g cli-open-dicom-with-chrome`
+3. If it fails to install due to permission issue, try to add `sudo`, `sudo npm install -g cli-open-dicom-with-chrome`
 
 ### usage 
 1. In your terminal, execute `dicom` to launch chrome extension 

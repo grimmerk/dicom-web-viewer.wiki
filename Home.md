@@ -1,5 +1,3 @@
-Welcome to the DICOM web viewer wiki!
-
 A Chrome extension to view the images in medical DICOM p10 files. This is not for clinical use and just a reference. 
 
 ## Features

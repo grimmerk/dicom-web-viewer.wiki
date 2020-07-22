@@ -1,17 +1,30 @@
 Welcome to the DICOM web viewer wiki!
 
-A Chrome extension to view the images in medical DICOM files. This is not for clinical use and just a reference. Two usages: 
-1.  View online DICOM files
-2.  View local offline DICOM files on your PC/MAC. Just drag your DICOM files (.dcm/.dicom/.DCM/.DICOM) onto Chrome browser or use file browser to open it. 
+A Chrome extension to view the images in medical DICOM p10 files. This is not for clinical use and just a reference. 
+
+## Features
+1. View online DICOM files by clicking DICOM urls 
+2. View offline DICOM by dragging files onto Chrome, or use built-in file browser to select files. 
+3. In terminal, use https://www.npmjs.com/package/cli-open-dicom-with-chrome to open DICOM files via this extension. 
+4. Shortcut (ctrl+u/cmd+u) to open extension viewer page. Or click extension icon.
+5. Support adjustable window center mode. 
+6. Support multi-frame, RGB DICOM files
+7. Support different plane views mode
 
 After installation (to enable offline viewing)
 1. Open the Extension Management page by navigating to "chrome://extensions" (input this in the address bar)
 2. Locate DICOM Image Viewer and click on the DETAILS button
 3. Turn Allow access to file URLs switch on
 
-## Change Log / Features
+## Change Log
 
-V1.3:
+v1.5:
+Add series mode to view different plane views (e.g. axial, sagittal and coronal)
+
+v1.4: 
+Change icon 
+
+v1.3:
 - [Add] Use mouse/touch press+move to change Window Center (level) and Window Width 
 - [Add] Add some difference common Window Center (level) modes (e.g. Brain/Lungs) 
 - [Add] Support MONOCHROME1 inverted color DICOM

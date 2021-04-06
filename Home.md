@@ -56,6 +56,10 @@ v1.1:
 v1.0:
 1. open DICOM p10 image file 
 
+## Misc
+[Not mentioned in feature list]
+This also supports those DICOM files with missing "Supported Transfer Syntax".
+
 ##  Not support yet:
 1. DICOM video format. 
 2. some non-linear Modality LUT case

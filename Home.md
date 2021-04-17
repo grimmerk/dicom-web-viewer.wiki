@@ -16,8 +16,11 @@ After installation (to enable offline viewing)
 
 ## Change Log
 
+v1.6: 
+Fix broken function to view online DICOM image, and add the snapshot for axial/sagittal/coronal view. 
+
 v1.5:
-Add series mode to view different plane views (e.g. axial, sagittal and coronal)
+Add series mode to view different plane views (e.g. axial, sagittal, and coronal)
 
 v1.4: 
 Change icon 
@@ -40,7 +43,7 @@ v1.2:
 5. Show some meta info. on UI
 
 v1.1.3:
-Add the function to view online DICOM files. Also add the support for .DCM, .DICOM and .dicom file extension. 
+Add the function to view online DICOM files. Also, add the support for .DCM, .DICOM and .dicom file extension. 
 
 v1.1.2:
 Detect outside-of-scan pixels and reset to minimal value (~air) when the file is using default unsigned pixel representation, intercept (-1024) and padding (-2000).
@@ -50,7 +53,7 @@ Rename the extension to DICOM image viewer
 
 v1.1:
 1. support multi-frame file
-2. add drop file zone in the opened DICOM extension page 
+2. add "drop file zone" in the opened DICOM extension page 
 3. add web site version: https://grimmer.io/dicom-web-viewer/
 
 v1.0:

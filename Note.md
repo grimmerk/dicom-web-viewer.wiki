@@ -20,4 +20,4 @@ Other useful utility:
 - (2021): https://boxdicom.com/ web
 
 Samples:
-- http://www.barre.nom.fr/medical/samples/. 
+- ~~http://www.barre.nom.fr/medical/samples/~~. https://barre.dev/medical/samples/

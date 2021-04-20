@@ -17,7 +17,9 @@ After installation (to enable offline viewing)
 ## Change Log
 
 v1.6: 
-Fix broken function to view online DICOM image, and add the snapshot for axial/sagittal/coronal view. 
+- Fix broken function to view online DICOM image
+- Add the snapshot for axial/sagittal/coronal view. 
+- Show transferSyntax on UI and print RGB planar in console
 
 v1.5:
 Add series mode to view different plane views (e.g. axial, sagittal, and coronal)

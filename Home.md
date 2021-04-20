@@ -67,7 +67,7 @@ This also supports those DICOM files with missing "Supported Transfer Syntax".
 1. DICOM video format. 
 2. (0028,3000) Modality LUT Sequence present DICOM
 3. YBR Photometric DICOM
-4. PALETTE COLOR DICOM support
+4. PALETTE COLOR Photometric DICOM
 
 ## CLI tool
 Use https://www.npmjs.com/package/cli-open-dicom-with-chrome, to open DICOM files with this chrome extension in your terminal

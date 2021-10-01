@@ -18,6 +18,7 @@ Other useful utility:
 - (201910 update): https://apps.apple.com/us/app/miele-lxiv/id988332475?mt=12 miele-lxiv, Mac Desktop DICOM viewer app. Open source. https://github.com/bettar/miele-lxiv  
 - (2020 update): http://www.itksnap.org/pmwiki/pmwiki.php, ITK-SNAP, 3D, Win/Mac/linux desktop. open source. 
 - (2021): https://boxdicom.com/ web
+- (2021): https://nroduit.github.io/en/ cross desktop app. Not test yet. https://github.com/nroduit/Weasis
 
 Samples:
 - ~~http://www.barre.nom.fr/medical/samples/~~. https://barre.dev/medical/samples/

@@ -9,12 +9,19 @@ A Chrome extension to view the images in medical DICOM p10 files. This is not fo
 6. Support multi-frame, RGB DICOM files
 7. Support different plane views mode
 
-After installation (to enable offline viewing)
+After installation, to enable dragging offline files onto Chrome function, please
 1. Open the Extension Management page by navigating to "chrome://extensions" (input this in the address bar)
 2. Locate DICOM Image Viewer and click on the DETAILS button
 3. Turn Allow access to file URLs switch on
 
 ## Change Log
+
+v1.7:
+- Migrate to use Python browser runtime and Python package to parse DICOM. Please wait for a second to load these. 
+- Improve UI. 
+- Add back PALETTE color support. 
+- List "1.2.840.10008.1.2.4.90" in not support list. 
+- When loading a folder to see its series plane views, if there are multiple series, we only show the first series and use the file/axial slider to switch files. Multiple series switching may be added in the future. 
 
 v1.6: 
 - Fix broken function to view online DICOM image
